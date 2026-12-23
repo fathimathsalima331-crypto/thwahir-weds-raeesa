@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Thwahir &amp; Raeesa Mehak | Wedding Invitation</title>
+<meta property="og:title" content="Mohammed Thwahir &amp; Raeesa Mehak | Wedding Invitation">
+<meta property="og:description" content="You are warmly invited to our Nikah and reception on 26 December 2026, Kasaragod.">
+<!-- Change your-site.com to your real web address -->
+<meta property="og:image" content="https://your-site.com/front.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cinzel:wght@600&family=Cormorant+Garamond:ital,wght@0,600;1,600&family=Pinyon+Script&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--m:#9e1030;--c:#fbf5ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--c);color:#49383a;font:600 20px/1.65 "Cormorant Garamond",serif;text-align:center;overflow-x:hidden}
+section{position:relative;padding:70px 20px}
+section:nth-of-type(even){background:linear-gradient(180deg,#fbf5ee,#f8e4e1,#fbf5ee)}
+h1,h2,h3{font-family:"Playfair Display",serif;color:var(--m);line-height:1.3;margin:10px 0}
+h2{font-size:clamp(28px,9vw,36px)}h3{font-size:clamp(25px,8vw,32px)}
+img{max-width:100%;height:auto}
+.ar{font:700 30px/2 Amiri,serif;color:var(--m)}
+.e{font:600 13px Cinzel,serif;letter-spacing:2px;text-transform:uppercase;color:#8a4f5a;margin:10px 0}
+.s{font:42px/1.3 "Pinyon Script",cursive;color:var(--m)}
+
+/* front page */
+#opening{position:fixed;inset:0;z-index:9;display:flex;overflow:auto;padding:10px;background:var(--c);transition:opacity 1s,visibility 1s}
+#opening.closed{opacity:0;visibility:hidden}
+.front{margin:auto;width:100%;max-width:440px}
+.front img{display:block;width:100%;height:auto;max-height:68vh;object-fit:contain}
+.front h2{font:44px/1.3 "Pinyon Script",cursive;color:var(--m);margin:0}
+
+/* sections */
+.hero{margin:14px;padding-top:70px;border:2px solid #e3bdb9;border-radius:150px 150px 30px 30px;box-shadow:inset 0 0 0 7px var(--c),inset 0 0 0 8px #e3bdb9}
+.hero h1{font-size:clamp(26px,7.4vw,34px);animation:glow 3.5s ease-in-out infinite}
+.pic{display:block;width:92%;max-width:440px;margin:24px auto;border:solid #fff;border-width:12px 12px 34px;border-radius:6px;box-shadow:0 8px 24px #9e103033;rotate:-3deg;animation:sway 6s ease-in-out infinite}
+.count{display:flex;justify-content:center;gap:8px;margin:22px 0}
+.count div{flex:0 1 78px;aspect-ratio:1;padding:8px 0;border-radius:50%;background:#fff;color:var(--m);border:2px dashed #d99aa2;line-height:1.35;font-size:15px;animation:beat 2s ease-in-out infinite}
+.count div:nth-child(2){animation-delay:.3s}
+.count div:nth-child(3){animation-delay:.6s}
+.count div:nth-child(4){animation-delay:.9s}
+.count b{display:block;font:700 27px "Playfair Display",serif}
+.box{max-width:420px;margin:24px auto;padding:44px 18px 30px;background:#fff;border:1px solid #e8c9c4;border-radius:140px 140px 10px 10px;box-shadow:0 10px 26px #9e103018}
+.box.ticket{padding-top:28px;background:#fff8f6;border:2px dashed var(--m);border-radius:18px}
+.rsvp{margin:36px 14px;background:#fff!important;border-top:6px solid var(--m);border-radius:20px;box-shadow:0 10px 30px #9e103022}
+.player{position:fixed;right:6px;bottom:6px;z-index:5;width:250px;height:80px;transform:scale(.384);transform-origin:bottom right}
+
+/* light footer */
+footer{margin:30px 14px 0;padding:44px 20px 60px;background:linear-gradient(180deg,#fff,#fbeae7);border:2px solid #e3bdb9;border-bottom:0;border-radius:50% 50% 0 0/110px 110px 0 0}
+footer .s,footer .ar{color:var(--m)}
+footer::before{content:"\2665\FE0E";display:inline-block;color:var(--m);font-size:30px;animation:beat 1.6s ease-in-out infinite}
+
+/* buttons */
+#open,.btn{cursor:pointer;background:var(--m);color:#fff;border:0;border-radius:30px;font:600 13px Cinzel,serif;text-decoration:none}
+#open{position:relative;overflow:hidden;margin-top:8px;padding:14px 30px;animation:pulse 2s infinite}
+#open::after{content:"";position:absolute;top:0;bottom:0;width:35%;left:-50%;background:linear-gradient(100deg,transparent,#fff7,transparent);animation:shine 2.6s infinite}
+.btn{display:inline-block;margin-top:14px;padding:12px 24px}
+.box .btn{background:transparent;color:var(--m);border:2px solid var(--m);animation:bob 2.4s ease-in-out infinite}
+.rsvp .btn{background:#146c43;padding:15px 30px;animation:wa 1.8s infinite}
+.btn:active{transform:scale(.94)}
+
+/* animations */
+.heart{position:absolute;bottom:0;color:#d98b96;pointer-events:none;opacity:0;animation:rise 6s linear infinite}
+.js .reveal>*{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}
+.js .reveal:nth-of-type(even)>*{transform:translateX(-35px)}
+.js .reveal:nth-of-type(3)>*{transform:scale(.85)}
+.js .reveal.show>*{opacity:1;transform:none}
+.js .reveal.show>*:nth-child(2){transition-delay:.15s}
+.js .reveal.show>*:nth-child(3){transition-delay:.3s}
+.js .reveal.show>*:nth-child(n+4){transition-delay:.45s}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #9e103077}100%{box-shadow:0 0 0 14px #9e103000}}
+@keyframes wa{0%{box-shadow:0 0 0 0 #146c4377}100%{box-shadow:0 0 0 14px #146c4300}}
+@keyframes shine{60%,100%{left:120%}}
+@keyframes bob{50%{translate:0 -5px}}
+@keyframes glow{50%{text-shadow:0 0 16px #e8a0a8}}
+@keyframes sway{50%{rotate:3deg}}
+@keyframes beat{50%{scale:1.07}}
+@keyframes rise{15%{opacity:.8}100%{opacity:0;translate:0 -340px}}
+@media(max-width:360px){
+  body{font-size:18px}
+  section{padding:52px 14px}
+  .count{gap:4px}
+  .count div{font-size:13px}
+  .count b{font-size:22px}
+  .s{font-size:34px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .js .reveal>*{opacity:1;transform:none}
+  .heart{display:none}
+}
+</style>
+</head>
+<body>
+
+<div id="opening">
+  <div class="front">
+    <img src="front.jpg" alt="The couple holding a bouquet">
+    <h2>Thwahir &amp; Raeesa</h2>
+    <p>26 December 2026</p>
+    <button id="open">Open invitation</button>
+  </div>
+</div>
+
+<section class="hero">
+  <p class="ar" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+  <p class="e">In the name of Allah, the Most Beneficent &amp; Merciful</p>
+  <h3>Mr. &amp; Mrs. Kovval Abdul Khader</h3>
+  <p>request the honour of your presence and blessings<br>as their beloved son begins a new chapter of life</p>
+  <h1>Mohammed Thwahir K</h1>
+  <p class="s">weds</p>
+  <h1>Raeesa Mehak</h1>
+  <p>Saturday<br>26 December 2026 · Rajab 17, 1448</p>
+</section>
+
+<section>
+  <p class="e">A celebration of love</p>
+  <h2>A beautiful beginning</h2>
+  <img class="pic" src="child.jpg" alt="Childhood picture of the two dressed as bride and groom">
+  <p class="s">Two hearts, one beautiful journey</p>
+  <p>Together in love, united in faith.</p>
+</section>
+
+<section>
+  <p class="e">The special day is approaching</p>
+  <h2>Counting down to the Nikah</h2>
+  <p>Saturday · 26 December 2026 · After Asr</p>
+  <div class="count" id="count"></div>
+  <p>Every moment brings us closer to our special day.</p>
+</section>
+
+<section>
+  <p class="e">You are cordially invited</p>
+  <h2>Wedding celebrations</h2>
+  <div class="box">
+    <h3>Nikah</h3>
+    <p>After Asr<br>Thekkil Juma Masjid<br>Thekkil, Kasaragod</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=Thekkil+Juma+Masjid+Thekkil+Kasaragod">Get directions</a>
+  </div>
+  <div class="box ticket">
+    <h3>Reception</h3>
+    <p>6:00 – 10:00 PM<br>Kovval House<br>P.O. Thekkil Ferry, Kasaragod</p>
+    <a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=Kovval+House+Thekkil+Ferry+Kasaragod">Get directions</a>
+  </div>
+</section>
+
+<section class="rsvp">
+  <h2>Your presence will make our day complete</h2>
+  <p>We would be honoured to have you with us on this beautiful and blessed occasion.<br><br>With blessings and warm regards,<br>Mr. &amp; Mrs. Kovval Abdul Khader</p>
+  <a class="btn" target="_blank" rel="noopener" href="https://wa.me/919446990545?text=Congratulations%20on%20your%20wedding!%20I%20will%20be%20happy%20to%20celebrate%20with%20you.">RSVP / Contact family</a>
+</section>
+
+<footer>
+  <p class="s">Thwahir &amp; Raeesa</p>
+  <p>26 DECEMBER 2026 · WITH LOVE AND BLESSINGS</p>
+  <p class="ar" lang="ar" dir="rtl">بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا</p>
+</footer>
+
+<div class="player"><div id="spotify"></div></div>
+
+<script>
+const $=id=>document.getElementById(id);
+const sections=document.querySelectorAll('body>section');
+
+let player;
+window.onSpotifyIframeApiReady=api=>api.createController($('spotify'),
+  {uri:'spotify:track:3apQRM2zkZrD0sq6CLRNiq',width:'100%',height:80},
+  c=>player=c);
+
+document.documentElement.classList.add('js');
+sections.forEach(s=>s.classList.add('reveal'));
+const watcher=new IntersectionObserver(list=>list.forEach(x=>{
+  if(x.isIntersecting){x.target.classList.add('show');watcher.unobserve(x.target)}
+}),{threshold:.1});
+
+document.body.style.overflow='hidden';
+$('open').onclick=()=>{
+  $('opening').classList.add('closed');
+  document.body.style.overflow='';
+  sections.forEach(s=>watcher.observe(s));
+  if(player)player.play();
+};
+
+[8,88,16,80].forEach((x,i)=>{
+  const h=document.createElement('span');
+  h.className='heart';
+  h.textContent='♥\uFE0E';
+  h.style.cssText='left:'+x+'%;animation-delay:'+i*1.4+'s';
+  document.querySelector('.hero').appendChild(h);
+});
+
+function tick(){
+  const d=new Date('2026-12-26T16:30:00+05:30')-Date.now();
+  if(d<=0){$('count').textContent='Alhamdulillah, the blessed day is here.';return}
+  $('count').innerHTML=[['Days',864e5,1e9],['Hours',36e5,24],['Minutes',6e4,60],['Seconds',1e3,60]]
+    .map(([n,u,m])=>'<div><b>'+Math.floor(d/u%m)+'</b>'+n+'</div>').join('');
+}
+tick();
+setInterval(tick,1000);
+</script>
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+</body>
+</html>
